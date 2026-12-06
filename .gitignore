@@ -5,4 +5,4 @@ x64/
 *.obj
 *.pdb
 *.ilk
-*.exe
+*.exe*.vcxproj.user
